@@ -1,8 +1,9 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Shanvi Nevatia</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Manrope:wght@300;400;500;600;700&display=swap');
@@ -245,354 +246,321 @@ footer a{color:var(--orange2);text-decoration:none}
 </head>
 <body>
 <nav id="sitenav">
-  <span class="nav-logo" onclick="showPage('home')">Shanvi Nevatia</span>
-  <ul class="nav-links">
-    <li><a onclick="showPage('home')" id="nav-home" class="active">Home</a></li>
-    <li><a onclick="showPage('about')" id="nav-about">About</a></li>
-    <li><a onclick="showPage('experience')" id="nav-experience">Experience</a></li>
-    <li><a onclick="showPage('projects')" id="nav-projects">Projects</a></li>
-    <li><a onclick="showPage('skills')" id="nav-skills">Skills</a></li>
-    <li><a onclick="showPage('contact')" id="nav-contact">Contact</a></li>
-  </ul>
-  <div class="nav-btns">
-    <a href="Shanvi_Nevatia_Resume_.pdf" target="_blank" class="nav-res">Resume ↗</a>
-    <span class="nav-cta" onclick="showPage('contact')">Get in Touch</span>
-  </div>
-  <div class="hamburger" onclick="toggleMobileMenu()"><span></span><span></span><span></span></div>
+<span class="nav-logo" onclick="showPage('home')">Shanvi Nevatia</span>
+<ul class="nav-links">
+<li><a class="active" id="nav-home" onclick="showPage('home')">Home</a></li>
+<li><a id="nav-about" onclick="showPage('about')">About</a></li>
+<li><a id="nav-experience" onclick="showPage('experience')">Experience</a></li>
+<li><a id="nav-projects" onclick="showPage('projects')">Projects</a></li>
+<li><a id="nav-skills" onclick="showPage('skills')">Skills</a></li>
+<li><a id="nav-contact" onclick="showPage('contact')">Contact</a></li>
+</ul>
+<div class="nav-btns">
+<a class="nav-res" href="Shanvi_Nevatia_Resume_.pdf" target="_blank">Resume ↗</a>
+<span class="nav-cta" onclick="showPage('contact')">Get in Touch</span>
+</div>
+<div class="hamburger" onclick="toggleMobileMenu()"><span></span><span></span><span></span></div>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
-  <a onclick="showPage('home');toggleMobileMenu()">Home</a>
-  <a onclick="showPage('about');toggleMobileMenu()">About</a>
-  <a onclick="showPage('experience');toggleMobileMenu()">Experience</a>
-  <a onclick="showPage('projects');toggleMobileMenu()">Projects</a>
-  <a onclick="showPage('skills');toggleMobileMenu()">Skills</a>
-  <a onclick="showPage('contact');toggleMobileMenu()">Contact</a>
-  <a href="Shanvi_Nevatia_Resume_.pdf" target="_blank" style="color:var(--orange2)">Resume ↗</a>
+<a onclick="showPage('home');toggleMobileMenu()">Home</a>
+<a onclick="showPage('about');toggleMobileMenu()">About</a>
+<a onclick="showPage('experience');toggleMobileMenu()">Experience</a>
+<a onclick="showPage('projects');toggleMobileMenu()">Projects</a>
+<a onclick="showPage('skills');toggleMobileMenu()">Skills</a>
+<a onclick="showPage('contact');toggleMobileMenu()">Contact</a>
+<a href="Shanvi_Nevatia_Resume_.pdf" style="color:var(--orange2)" target="_blank">Resume ↗</a>
 </div>
-
 <div id="page-container">
 <div class="page active" id="page-home">
 <section id="hero">
-  <div class="hero-grid-bg"></div><div class="hero-glow"></div>
-  <div class="hero-inner">
-    <div class="hero-left">
-      <div class="hero-tag"><div class="hero-tag-dot"></div>Robotics ET · AI/ML Optimization · Purdue</div>
-      <h1 class="hero-name"><span class="first">Hello, I'm</span><span class="last">Shanvi.</span></h1>
-      <div class="hero-type" id="heroTyping"><span class="cursor-blink"></span></div>
-      <div class="hero-btns">
-        <span class="btn-p" onclick="showPage('projects')">View Projects →</span>
-        <a href="Shanvi_Nevatia_Resume_.pdf" target="_blank" class="btn-s">Resume ↗</a>
-      </div>
-    </div>
-    <div class="hero-photo-panel">
-      <div class="photo-circle"><img src="shanvi_photo.png" alt="Shanvi Nevatia"/></div>
-      <div class="photo-caption">Shanvi Nevatia · Purdue '28</div>
-    </div>
-  </div>
+<div class="hero-grid-bg"></div><div class="hero-glow"></div>
+<div class="hero-inner">
+<div class="hero-left">
+<div class="hero-tag"><div class="hero-tag-dot"></div>Robotics ET · AI/ML Optimization · Purdue</div>
+<h1 class="hero-name"><span class="first">Hello, I'm</span><span class="last">Shanvi.</span></h1>
+<div class="hero-type" id="heroTyping"><span class="cursor-blink"></span></div>
+<div class="hero-btns">
+<span class="btn-p" onclick="showPage('projects')">View Projects →</span>
+<a class="btn-s" href="Shanvi_Nevatia_Resume_.pdf" target="_blank">Resume ↗</a>
+</div>
+</div>
+<div class="hero-photo-panel">
+<div class="photo-circle"><img alt="Shanvi Nevatia" src="shanvi_photo.png"/></div>
+<div class="photo-caption">Shanvi Nevatia · Purdue '28</div>
+</div>
+</div>
 </section>
-
 <section class="stats-row">
-  <div class="sbox"><div class="skey">Degree</div><div class="sval">Robotics ET</div><div class="ssub">Manufacturing ET · AI/ML Track</div></div>
-  <div class="sbox"><div class="skey">University</div><div class="sval">Purdue University</div><div class="ssub">West Lafayette · Dean's List</div></div>
-  <div class="sbox"><div class="skey">Focus</div><div class="sval">AI + Robotics + Data</div><div class="ssub">Where models meet real systems</div></div>
-  <div class="sbox"><div class="skey">Published</div><div class="sval">3 Papers</div><div class="ssub">Robotics · AI · Education</div></div>
+<div class="sbox"><div class="skey">Degree</div><div class="sval">Robotics ET</div><div class="ssub">Manufacturing ET · AI/ML Track</div></div>
+<div class="sbox"><div class="skey">University</div><div class="sval">Purdue University</div><div class="ssub">West Lafayette · Dean's List</div></div>
+<div class="sbox"><div class="skey">Focus</div><div class="sval">AI + Robotics + Data</div><div class="ssub">Where models meet real systems</div></div>
+<div class="sbox"><div class="skey">Published</div><div class="sval">3 Papers</div><div class="ssub">Robotics · AI · Education</div></div>
 </section>
-
 <section class="about-band">
-  <div><div class="ab-h">Engineering that<br/><em>ships.</em></div><span class="ab-btn" onclick="showPage('about')">More about me →</span></div>
-  <div>
-    <p class="ab-p">I'm a <strong>Robotics Engineering Technology</strong> student at Purdue on the AI/ML Optimization track, with minors in CIT and Management and a certificate in Data Science.</p>
-    <p class="ab-p">I build at the intersection of <strong>AI</strong>, <strong>robotics</strong>, and <strong>data</strong> — because the best technical systems don't just compute, they act in the real world.</p>
-  </div>
+<div><div class="ab-h">Engineering that<br/><em>ships.</em></div><span class="ab-btn" onclick="showPage('about')">More about me →</span></div>
+<div>
+<p class="ab-p">I'm a <strong>Robotics Engineering Technology</strong> student at Purdue on the AI/ML Optimization track, with minors in CIT and Management and a certificate in Data Science.</p>
+<p class="ab-p">I build at the intersection of <strong>AI</strong>, <strong>robotics</strong>, and <strong>data</strong> — because the best technical systems don't just compute, they act in the real world.</p>
+</div>
 </section>
-
 <section class="build-row">
-  <div class="build-label">Currently building toward</div>
-  <div class="build-chips">
-    <span>🤖 Robotics ML</span><span>📊 Data Systems</span><span>🧠 Applied AI</span><span>🧩 Product Strategy</span>
-  </div>
+<div class="build-label">Currently building toward</div>
+<div class="build-chips">
+<span>🤖 Robotics ML</span><span>📊 Data Systems</span><span>🧠 Applied AI</span><span>🧩 Product Strategy</span>
+</div>
 </section>
-
 <section class="nav-cards">
-  <div class="nc" onclick="showPage('about')"><div><div class="nc-tag">Who I am</div><div class="nc-title">About</div></div><span class="nc-arrow">↗</span></div>
-  <div class="nc" onclick="showPage('experience')"><div><div class="nc-tag">Career</div><div class="nc-title">Experience</div></div><span class="nc-arrow">↗</span></div>
-  <div class="nc" onclick="showPage('projects')"><div><div class="nc-tag">Portfolio</div><div class="nc-title">Projects</div></div><span class="nc-arrow">↗</span></div>
-  <div class="nc" onclick="showPage('skills')"><div><div class="nc-tag">Toolkit</div><div class="nc-title">Skills</div></div><span class="nc-arrow">↗</span></div>
+<div class="nc" onclick="showPage('about')"><div><div class="nc-tag">Who I am</div><div class="nc-title">About</div></div><span class="nc-arrow">↗</span></div>
+<div class="nc" onclick="showPage('experience')"><div><div class="nc-tag">Career</div><div class="nc-title">Experience</div></div><span class="nc-arrow">↗</span></div>
+<div class="nc" onclick="showPage('projects')"><div><div class="nc-tag">Portfolio</div><div class="nc-title">Projects</div></div><span class="nc-arrow">↗</span></div>
+<div class="nc" onclick="showPage('skills')"><div><div class="nc-tag">Toolkit</div><div class="nc-title">Skills</div></div><span class="nc-arrow">↗</span></div>
 </section>
 </div>
-
 <div class="page" id="page-about">
 <div class="page-header"><div class="page-header-grid"></div><div class="eyebrow">Who I am</div><h1>About <em>me</em></h1><p class="page-header-sub">A bit more than what's on the resume.</p></div>
 <div class="content">
-  <div class="about-grid">
-    <div class="about-card about-full">
-      <div class="about-photo"><img src="shanvi_photo2.png" alt="Shanvi"/></div>
-      <h3><span>👋</span>About Me</h3>
-      <p>I'm an undergrad majoring in <strong>Robotics Engineering Technology</strong> at Purdue University, with a concentration in <strong>AI/ML Optimization</strong>, dual minors in <strong>CIT and Management</strong>, and a certificate in <strong>Applications of Data Science</strong>.</p>
-      <p>I’m most interested in the decisions behind a system: what problem is actually worth solving, what trade-offs shape the design, and how the final result will be experienced by the people using it. I tend to look beyond whether something functions and ask what could make it clearer, smarter, or more useful. That way of thinking is part of what draws me to <strong>wearable technology</strong>, <strong>Formula 1</strong>, <strong>humanoid robots</strong>, and <strong>practical robotics</strong>. I’m especially interested in opportunities where I can keep learning, contribute to real projects, and understand how strong technical decisions are made in practice.</p>
-      <p>Outside the classroom, community has always mattered to me. Founding two initiatives taught me the importance of following through when other people are counting on me, while <strong>basketball</strong> and <strong>Taekwondo</strong> shaped the discipline and composure I bring to my work.</p>
-    </div>
-
-    <div class="about-card">
-      <h3><span>📋</span>At a Glance</h3>
-      <div class="vitals">
-        <div class="vital"><div class="vital-key">University</div><div class="vital-val">Purdue University</div></div>
-        <div class="vital"><div class="vital-key">Degree</div><div class="vital-val">B.Sc Manufacturing ET</div></div>
-        <div class="vital"><div class="vital-key">Track</div><div class="vital-val">AI/ML Optimization</div></div>
-        <div class="vital"><div class="vital-key">Minors</div><div class="vital-val">CIT · Management</div></div>
-        <div class="vital"><div class="vital-key">Recognition</div><div class="vital-val">Dean's List · Semester Honors</div></div>
-        <div class="vital"><div class="vital-key">Languages</div><div class="vital-val">English · Hindi · Bengali</div></div>
-      </div>
-    </div>
-
-    <div class="about-card">
-      <h3><span>🌟</span>Beyond Tech</h3>
-      <p style="margin-bottom:16px;">Outside of robotics and code, I enjoy:</p>
-      <div class="hobby-chips">
-        <div class="hchip">🏀 Basketball</div><div class="hchip">🥋 Taekwondo</div><div class="hchip">🏎️ Formula 1</div>
-        <div class="hchip">🌊 Rafting &amp; Kayaking</div><div class="hchip">✈️ Travelling</div><div class="hchip">⛺ Ropes Course</div>
-        <div class="hchip">🤝 Volunteering</div><div class="hchip">🏆 Sports Enthusiast</div><div class="hchip">💻 Vibe Coding</div>
-      </div>
-    </div>
-
-    <div class="about-card about-full">
-      <h3><span>🌍</span>Community &amp; Impact</h3>
-      <div class="impact-list">
-        <div class="impact-item"><div>🛡️</div><div><div class="impact-title">CyberShield <span class="impact-badge">Founder</span></div><div class="impact-text">Cybersecurity non-profit reaching 500+ community members through workshops, podcasts, and a real-time volunteer helpline.</div></div></div>
-        <div class="impact-item"><div>📢</div><div><div class="impact-title">Digital Provide <span class="impact-badge">Founder</span></div><div class="impact-text">Digital marketing agency for non-profits — served 7+ organizations focused on gender equality, mental health, and menstrual equity.</div></div></div>
-        <div class="impact-item"><div>👩‍💻</div><div><div class="impact-title">Women in Technology <span class="impact-badge">Mentor · Purdue</span></div><div class="impact-text">Supporting gender equity and representation in STEM through community events and mentorship.</div></div></div>
-        <div class="impact-item"><div>📚</div><div><div class="impact-title">Changemakers' Collective &amp; TribesForGood <span class="impact-badge">Volunteer</span></div><div class="impact-text">Taught math to underprivileged middle school children — students improved mock exam scores by an average of 15 marks. Also authored sustainability blogs as part of their Editorial Team.</div></div></div>
-        <div class="impact-item"><div>🏠</div><div><div class="impact-title">Habitat for Humanity <span class="impact-badge">Volunteer</span></div><div class="impact-text">Fundraised INR 20,000 by conducting city-wide presentations and online sessions to help build homes for families of army martyrs.</div></div></div>
-      </div>
-    </div>
-  </div>
+<div class="about-grid">
+<div class="about-card about-full">
+<div class="about-photo"><img alt="Shanvi" src="shanvi_photo2.png"/></div>
+<h3><span>👋</span>About Me</h3>
+<p>I'm an undergrad majoring in <strong>Robotics Engineering Technology</strong> at Purdue University, with a concentration in <strong>AI/ML Optimization</strong>, dual minors in <strong>CIT and Management</strong>, and a certificate in <strong>Applications of Data Science</strong>.</p>
+<p>I’m most interested in the decisions behind a system: what problem is actually worth solving, what trade-offs shape the design, and how the final result will be experienced by the people using it. I tend to look beyond whether something functions and ask what could make it clearer, smarter, or more useful. That way of thinking is part of what draws me to <strong>wearable technology</strong>, <strong>Formula 1</strong>, <strong>humanoid robots</strong>, and <strong>practical robotics</strong>. I’m especially interested in opportunities where I can keep learning, contribute to real projects, and understand how strong technical decisions are made in practice.</p>
+<p>Outside the classroom, community has always mattered to me. Founding two initiatives taught me the importance of following through when other people are counting on me, while <strong>basketball</strong> and <strong>Taekwondo</strong> shaped the discipline and composure I bring to my work.</p>
+</div>
+<div class="about-card">
+<h3><span>📋</span>At a Glance</h3>
+<div class="vitals">
+<div class="vital"><div class="vital-key">University</div><div class="vital-val">Purdue University</div></div>
+<div class="vital"><div class="vital-key">Degree</div><div class="vital-val">B.Sc Manufacturing ET</div></div>
+<div class="vital"><div class="vital-key">Track</div><div class="vital-val">AI/ML Optimization</div></div>
+<div class="vital"><div class="vital-key">Minors</div><div class="vital-val">CIT · Management</div></div>
+<div class="vital"><div class="vital-key">Recognition</div><div class="vital-val">Dean's List · Semester Honors</div></div>
+<div class="vital"><div class="vital-key">Languages</div><div class="vital-val">English · Hindi · Bengali</div></div>
 </div>
 </div>
-
+<div class="about-card">
+<h3><span>🌟</span>Beyond Tech</h3>
+<p style="margin-bottom:16px;">Outside of robotics and code, I enjoy:</p>
+<div class="hobby-chips">
+<div class="hchip">🏀 Basketball</div><div class="hchip">🥋 Taekwondo</div><div class="hchip">🏎️ Formula 1</div>
+<div class="hchip">🌊 Rafting &amp; Kayaking</div><div class="hchip">✈️ Travelling</div><div class="hchip">⛺ Ropes Course</div>
+<div class="hchip">🤝 Volunteering</div><div class="hchip">🏆 Sports Enthusiast</div><div class="hchip">💻 Vibe Coding</div>
+</div>
+</div>
+<div class="about-card about-full">
+<h3><span>🌍</span>Community &amp; Impact</h3>
+<div class="impact-list">
+<div class="impact-item"><div>🛡️</div><div><div class="impact-title">CyberShield <span class="impact-badge">Founder</span></div><div class="impact-text">Cybersecurity non-profit reaching 500+ community members through workshops, podcasts, and a real-time volunteer helpline.</div></div></div>
+<div class="impact-item"><div>📢</div><div><div class="impact-title">Digital Provide <span class="impact-badge">Founder</span></div><div class="impact-text">Digital marketing agency for non-profits — served 7+ organizations focused on gender equality, mental health, and menstrual equity.</div></div></div>
+<div class="impact-item"><div>👩‍💻</div><div><div class="impact-title">Women in Technology <span class="impact-badge">Mentor · Purdue</span></div><div class="impact-text">Supporting gender equity and representation in STEM through community events and mentorship.</div></div></div>
+<div class="impact-item"><div>📚</div><div><div class="impact-title">Changemakers' Collective &amp; TribesForGood <span class="impact-badge">Volunteer</span></div><div class="impact-text">Taught math to underprivileged middle school children — students improved mock exam scores by an average of 15 marks. Also authored sustainability blogs as part of their Editorial Team.</div></div></div>
+<div class="impact-item"><div>🏠</div><div><div class="impact-title">Habitat for Humanity <span class="impact-badge">Volunteer</span></div><div class="impact-text">Fundraised INR 20,000 by conducting city-wide presentations and online sessions to help build homes for families of army martyrs.</div></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
 <div class="page" id="page-experience">
 <div class="page-header"><div class="page-header-grid"></div><div class="eyebrow">Career</div><h1>Experience &amp; <em>Education</em></h1><p class="page-header-sub">From industrial robots to AI systems — a record of building real things.</p></div>
 <div class="content">
-  <div class="exp-section-label">Education</div>
-  <div class="edu-card">
-    <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;">
-      <div class="edu-school">Purdue University, West Lafayette</div>
-      <span class="edu-pill">Aug 2024 – May 2028</span>
-    </div>
-    <div class="edu-deg" style="margin-top:14px;">
-      <div><span style="color:var(--orange2);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;">Degree</span>&nbsp;&nbsp;&nbsp;<span style="color:rgba(255,255,255,.75);">B.Sc. Manufacturing Engineering Technology</span></div>
-      <div><span style="color:var(--orange2);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;">Major</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color:rgba(255,255,255,.75);">Robotics Engineering Technology — AI/ML Optimization Track</span></div>
-      <div><span style="color:var(--orange2);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;">Minors</span>&nbsp;&nbsp;<span style="color:rgba(255,255,255,.75);">CIT &amp; Management</span>&nbsp;&nbsp;<span style="color:var(--muted2)">|</span>&nbsp;&nbsp;<span style="color:var(--orange2);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;">Certificate</span>&nbsp;&nbsp;<span style="color:rgba(255,255,255,.75);">Data Science</span></div>
-      <div><span style="color:var(--orange2);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;">Recognition</span>&nbsp;&nbsp;<span style="color:rgba(255,255,255,.75);">Dean's List &amp; Semester Honors</span></div>
-    </div>
-  </div>
-
-  <div class="exp-section-label" style="margin-top:48px;">Work Experience<span style="font-size:11px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted2);">(tap a card to expand)</span></div>
-  <div class="exp-timeline">
-
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🔬</div><div><div class="exp-role">Research Assistant</div><div class="exp-co">Center for AI &amp; Robotics Excellence in Medicine (CARE Lab) · Purdue University Edwardson School of Industrial Engineering</div></div></div><div class="exp-hr"><span class="badge">May 2026 – Present</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Automated CARE's Annual Workshop scheduling by designing a Google Apps Script–driven availability poll that auto-aggregates three-tier responses from faculty, affiliates, and corporate partners in a live Google Sheet.</li><li>Acquired hands-on proficiency in Purdue's ZOPE content management platform, including its template and tag-based publishing structure, to support upcoming updates to CARE's departmental website.</li><li>Synthesized primary research literature for faculty briefings — including a Physical AI precision-medicine framework and two hand-gesture HCI studies — distilling AI's shift from analysis toward physical-world perception and action.</li><li>Led the messaging strategy behind CARE's brochure and consortium partner CTA panel, repositioning generic labels into benefit-driven value propositions (e.g., "Advance Research," "Co-Develop Technology") and authoring positioning copy for CARE's four core research pillars to sharpen the pitch for a mixed academic and industry audience.</li><li>Mapped CE/CME/CPE accreditation pathways across Purdue's Pharmacy, Nursing, and Online divisions, building a contact-verification tracker and cross-departmental outreach pipeline to identify and pursue partnership opportunities.</li></ul><div class="exp-tags"><span class="tag">Google Apps Script</span><span class="tag">ZOPE / CMS</span><span class="tag">Research Synthesis</span><span class="tag">Product Strategy</span><span class="tag">Messaging Strategy</span><span class="tag">Stakeholder Outreach</span></div></div></div></div></div>
-
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🐾</div><div><div class="exp-role">Data Engineering Intern</div><div class="exp-co">TribesForGOOD · Mumbai-based Social Impact Company</div></div></div><div class="exp-hr"><span class="badge">Jun 2026 – Aug 2026</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Designed and built an end-to-end geospatial data pipeline spanning Mumbai's 24 municipal wards using Python and GeoPandas.</li><li>Architected a database schema and priority-scoring system combining satellite heat data, municipal census records, and population density data.</li><li>Developed a FastAPI backend to serve ward-level priority scores to a public-facing interactive map.</li><li>Advanced the initiative from reactive to predictive risk planning by building a PyTorch forecasting model.</li></ul><div class="exp-tags"><span class="tag">Python</span><span class="tag">GeoPandas</span><span class="tag">FastAPI</span><span class="tag">PyTorch</span><span class="tag">Geospatial Data</span></div></div></div></div></div>
-
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🎓</div><div><div class="exp-role">Undergraduate Teaching Assistant</div><div class="exp-co">Gateway to Engineering Technology · Purdue</div></div></div><div class="exp-hr"><span class="badge">Aug 2025 – Dec 2025</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Teaching and grading 200+ students covering physics, circuit prototyping, SolidWorks CAD, and data analysis.</li><li>Providing detailed feedback on assignments, quizzes, and exams to strengthen problem-solving skills.</li></ul><div class="exp-tags"><span class="tag">Teaching</span><span class="tag">SolidWorks</span><span class="tag">200+ students</span></div></div></div></div></div>
-
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🏛️</div><div><div class="exp-role">SOS Administrator</div><div class="exp-co">University Residences · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Jan 2025 – Apr 2026</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Resolved 10+ student and faculty inquiries daily, enhancing office responsiveness.</li><li>Trained and assisted new administrative staff, improving onboarding efficiency and team productivity.</li><li>Processed, organized, and managed data of 55,000+ students and faculty while complying with University policies.</li></ul><div class="exp-tags"><span class="tag">Administration</span><span class="tag">Data Management</span></div></div></div></div></div>
-
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">📊</div><div><div class="exp-role">Programmer</div><div class="exp-co">The Data Mine · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Aug 2024 – Dec 2025</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Leveraged Python and R for data manipulation, visualization, and evaluation.</li><li>Collaborated with teams to analyze extensive datasets and formulate impactful solutions.</li><li>Engineered statistical models and strategies to address industry-relevant problems.</li></ul><div class="exp-tags"><span class="tag">Python</span><span class="tag">R</span><span class="tag">SQL</span><span class="tag">Statistics</span></div></div></div></div></div>
-
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🤖</div><div><div class="exp-role">Applied AI Developer Intern</div><div class="exp-co">Kairos Technologies</div><div class="exp-loc">Digital Engineering &amp; AI Firm</div></div></div><div class="exp-hr"><span class="badge">Jun 2025 – Jul 2025</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Built full-stack AI chatbot using Python, FastAPI, and Tkinter across 10+ file types with 80%+ extraction accuracy.</li><li>Evaluated GPT-4o, Claude, Gemini, and LLaMA across 30+ prompt scenarios — improving accuracy by 60% and response speed by 40%.</li><li>Designed a data summarization pipeline reducing processing time by 60% for files exceeding 1M rows.</li><li>Engineered multi-user support across 50+ test sessions, reducing session load time by 60%.</li></ul><div class="exp-tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LLMs</span><span class="tag">Tkinter</span><span class="tag">Pandas</span><span class="tag">OpenAI API</span></div></div></div></div></div>
-
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🖥️</div><div><div class="exp-role">Developer Intern</div><div class="exp-co">Lee and Nee Software · IT Firm</div></div></div><div class="exp-hr"><span class="badge">May 2022 – Jul 2023</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Debugged software and rectified syntax and logic errors across multiple product lines.</li><li>Documented client requirements through market research and interviews; built databases and queries.</li><li>Conducted competitor benchmarking and submitted product improvement reports.</li></ul><div class="exp-tags"><span class="tag">Software Dev</span><span class="tag">Debugging</span><span class="tag">Databases</span></div></div></div></div></div>
-
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">💻</div><div><div class="exp-role">Research Intern</div><div class="exp-co">Funcode · IT Start-up</div></div></div><div class="exp-hr"><span class="badge">Dec 2022 – Jan 2023</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Designed and administered questionnaires to evaluate stress factors, collecting insights from 50+ respondents.</li><li>Leveraged Python and Pandas for data manipulation, visualization, and analysis.</li><li>Presented findings with infographics, highlighting key issues and recommendations.</li></ul><div class="exp-tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Research</span><span class="tag">Data Viz</span></div></div></div></div></div>
-  </div>
-
-  <div class="exp-section-label">Leadership &amp; Initiatives<span style="font-size:11px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted2);">(tap a card to expand)</span></div>
-  <div class="exp-timeline">
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">👩‍💻</div><div><div class="exp-role">Mentor</div><div class="exp-co">Women in Technology · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Aug 2025 – Present</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Mentoring underrepresented students in STEM, providing guidance on academic paths, internships, and technical skill-building.</li><li>Supporting gender equity and representation through community events, workshops, and networking across engineering and CS at Purdue.</li><li>Connecting members with industry professionals and research opportunities in robotics, ML, and software.</li></ul><div class="exp-tags"><span class="tag">Mentorship</span><span class="tag">Community</span><span class="tag">STEM Equity</span></div></div></div></div></div>
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">⚡</div><div><div class="exp-role">Accelerator Program Mentee</div><div class="exp-co">ML@Purdue · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Jan 2026 – May 2026</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Selected as an Accelerator Program Mentee, receiving structured mentorship in applied ML research, project scoping, and technical execution.</li><li>Implemented supervised ML models with feature engineering and evaluation for a robotics-focused project.</li><li>Collaborated with peers on model evaluation pipelines and iterated on project design with mentor feedback.</li></ul><div class="exp-tags"><span class="tag">ML</span><span class="tag">Supervised Learning</span><span class="tag">Feature Engineering</span><span class="tag">Robotics</span></div></div></div></div></div>
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🦾</div><div><div class="exp-role">Software Sub-Team Member</div><div class="exp-co">Humanoid Robotics Club · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Aug 2024 – May 2025</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Developed algorithms for humanoid robot control systems ensuring precise movement and coordination.</li><li>Programmed sensor systems to detect and prevent malfunctions in dynamic environments.</li><li>Collaborated with hardware team to synchronize software and mechanical systems.</li></ul><div class="exp-tags"><span class="tag">C++</span><span class="tag">Robotics</span><span class="tag">Sensors</span><span class="tag">Control Systems</span></div></div></div></div></div>
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🛡️</div><div><div class="exp-role">Founder</div><div class="exp-co">CyberShield · Cybersecurity Non-Profit</div></div></div><div class="exp-hr"><span class="badge">Jun 2023 – Jul 2024</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Launched initiative spreading cybersecurity awareness via social media, blogs, and podcasts, reaching 100+ community members.</li><li>Conducted 4 virtual and 2 on-site workshops on cybersecurity and cyberbullying for 50+ students aged 12–18.</li><li>Developed cyber-safety helpline with 10+ volunteers, helping 500+ people with real-time queries.</li></ul><div class="exp-tags"><span class="tag">Founder</span><span class="tag">Non-Profit</span><span class="tag">Cybersecurity</span></div></div></div></div></div>
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">👗</div><div><div class="exp-role">Founder</div><div class="exp-co">The Tech Closet · Sustainable Fashion Initiative</div></div></div><div class="exp-hr"><span class="badge">Sep 2022 – Jan 2025</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Founded a technology-driven sustainable fashion initiative combining environmental awareness with community action.</li><li>Spread awareness about the environmental costs of textiles and the importance of reuse and recycling.</li><li>Collected 500+ clothing items and donated them to local shelters.</li></ul><div class="exp-tags"><span class="tag">Founder</span><span class="tag">Sustainability</span><span class="tag">Community</span></div></div></div></div></div>
-    <div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">📢</div><div><div class="exp-role">Founder</div><div class="exp-co">Digital Provide · Digital Marketing for Non-Profits</div></div></div><div class="exp-hr"><span class="badge">May 2020 – Jul 2024</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Managed social media for 7+ non-profits focused on gender equality, mental health, and menstrual equity.</li><li>Built a team of 4 and created 150+ content pieces and 50+ blogs.</li><li>Tracked and analyzed engagement data, improving followers by 30% and community reach by 20% on average.</li></ul><div class="exp-tags"><span class="tag">Founder</span><span class="tag">Social Media</span><span class="tag">Data Analytics</span><span class="tag">Content</span></div></div></div></div></div>
-  </div>
+<div class="exp-section-label">Education</div>
+<div class="edu-card">
+<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;">
+<div class="edu-school">Purdue University, West Lafayette</div>
+<span class="edu-pill">Aug 2024 – May 2028</span>
+</div>
+<div class="edu-deg" style="margin-top:14px;">
+<div><span style="color:var(--orange2);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;">Degree</span>   <span style="color:rgba(255,255,255,.75);">B.Sc. Manufacturing Engineering Technology</span></div>
+<div><span style="color:var(--orange2);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;">Major</span>     <span style="color:rgba(255,255,255,.75);">Robotics Engineering Technology — AI/ML Optimization Track</span></div>
+<div><span style="color:var(--orange2);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;">Minors</span>  <span style="color:rgba(255,255,255,.75);">CIT &amp; Management</span>  <span style="color:var(--muted2)">|</span>  <span style="color:var(--orange2);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;">Certificate</span>  <span style="color:rgba(255,255,255,.75);">Data Science</span></div>
+<div><span style="color:var(--orange2);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;">Recognition</span>  <span style="color:rgba(255,255,255,.75);">Dean's List &amp; Semester Honors</span></div>
 </div>
 </div>
-
+<div class="exp-section-label" style="margin-top:48px;">Work Experience<span style="font-size:11px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted2);">(tap a card to expand)</span></div>
+<div class="exp-timeline"><div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🌎</div><div><div class="exp-role">Research Software Developer</div><div class="exp-co">Sustainability Research Engine (SRE) · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Dec 2026 – Present</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Contributing to the development and maintenance of a research software platform for environmental data analysis and visualization.</li><li>Working with environmental datasets including USGS NWIS streamflow data, NOAA daily climate data, and NLCD land-cover data.</li><li>Working across Python-based research workflows and Azure infrastructure, including Azure VMs, Azure Storage, Azure App Services, and GitHub Actions.</li></ul><div class="exp-tags"><span class="tag">Python</span><span class="tag">Azure</span><span class="tag">Azure Storage</span><span class="tag">GitHub Actions</span><span class="tag">Environmental Data</span><span class="tag">Data Engineering</span></div></div></div></div></div><div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">📝</div><div><div class="exp-role">Proctor</div><div class="exp-co">Purdue Testing Services · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Nov 2026 – Present</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Monitor examination sessions and maintain secure, orderly testing environments while following university testing procedures.</li></ul><div class="exp-tags"><span class="tag">Examination Proctoring</span><span class="tag">Testing Procedures</span></div></div></div></div></div><div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🤖</div><div><div class="exp-role">Undergraduate Researcher</div><div class="exp-co">Smart Learning Factory · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Oct 2026 – Present</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Developing a Python/Streamlit AI dashboard integrating computer vision and agentic AI for robotic-arm pick-and-place workflows.</li><li>Working on a computer-vision-based heart-rate monitoring system to detect worker fatigue and support rest guidance during robotic tasks.</li></ul><div class="exp-tags"><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">OpenCV</span><span class="tag">Computer Vision</span><span class="tag">Agentic AI</span><span class="tag">Robotics</span></div></div></div></div></div><div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">📊</div><div><div class="exp-role">Undergraduate Grader</div><div class="exp-co">STAT 301 · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Aug 2026 – Dec 2026</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Graded statistical computing labs and data-project checkpoints covering statistical analysis, hypothesis testing, ANOVA, and regression.</li><li>Evaluated student submissions against assignment rubrics and provided consistent, criteria-based feedback.</li></ul><div class="exp-tags"><span class="tag">Statistical Analysis</span><span class="tag">ANOVA</span><span class="tag">Regression</span><span class="tag">Grading</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🔬</div><div><div class="exp-role">Research Assistant</div><div class="exp-co">Center for AI &amp; Robotics Excellence in Medicine (CARE Lab) · Purdue University Edwardson School of Industrial Engineering</div></div></div><div class="exp-hr"><span class="badge">May 2026 – Dec 2026</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Automated CARE's Annual Workshop scheduling by designing a Google Apps Script–driven availability poll that auto-aggregates three-tier responses from faculty, affiliates, and corporate partners in a live Google Sheet.</li><li>Acquired hands-on proficiency in Purdue's ZOPE content management platform, including its template and tag-based publishing structure, to support upcoming updates to CARE's departmental website.</li><li>Synthesized primary research literature for faculty briefings — including a Physical AI precision-medicine framework and two hand-gesture HCI studies — distilling AI's shift from analysis toward physical-world perception and action.</li><li>Led the messaging strategy behind CARE's brochure and consortium partner CTA panel, repositioning generic labels into benefit-driven value propositions (e.g., "Advance Research," "Co-Develop Technology") and authoring positioning copy for CARE's four core research pillars to sharpen the pitch for a mixed academic and industry audience.</li><li>Mapped CE/CME/CPE accreditation pathways across Purdue's Pharmacy, Nursing, and Online divisions, building a contact-verification tracker and cross-departmental outreach pipeline to identify and pursue partnership opportunities.</li></ul><div class="exp-tags"><span class="tag">Google Apps Script</span><span class="tag">ZOPE / CMS</span><span class="tag">Research Synthesis</span><span class="tag">Product Strategy</span><span class="tag">Messaging Strategy</span><span class="tag">Stakeholder Outreach</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🐾</div><div><div class="exp-role">Data Engineering Intern</div><div class="exp-co">TribesForGOOD · Mumbai-based Social Impact Company</div></div></div><div class="exp-hr"><span class="badge">Jun 2026 – Aug 2026</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Designed and built an end-to-end geospatial data pipeline spanning Mumbai's 24 municipal wards using Python and GeoPandas.</li><li>Architected a database schema and priority-scoring system combining satellite heat data, municipal census records, and population density data.</li><li>Developed a FastAPI backend to serve ward-level priority scores to a public-facing interactive map.</li><li>Advanced the initiative from reactive to predictive risk planning by building a PyTorch forecasting model.</li></ul><div class="exp-tags"><span class="tag">Python</span><span class="tag">GeoPandas</span><span class="tag">FastAPI</span><span class="tag">PyTorch</span><span class="tag">Geospatial Data</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🎓</div><div><div class="exp-role">Undergraduate Teaching Assistant</div><div class="exp-co">Gateway to Engineering Technology · Purdue</div></div></div><div class="exp-hr"><span class="badge">Aug 2025 – Dec 2025</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Teaching and grading 200+ students covering physics, circuit prototyping, SolidWorks CAD, and data analysis.</li><li>Providing detailed feedback on assignments, quizzes, and exams to strengthen problem-solving skills.</li></ul><div class="exp-tags"><span class="tag">Teaching</span><span class="tag">SolidWorks</span><span class="tag">200+ students</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🏛️</div><div><div class="exp-role">SOS Administrator</div><div class="exp-co">University Residences · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Jan 2025 – Apr 2026</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Resolved 10+ student and faculty inquiries daily, enhancing office responsiveness.</li><li>Trained and assisted new administrative staff, improving onboarding efficiency and team productivity.</li><li>Processed, organized, and managed data of 55,000+ students and faculty while complying with University policies.</li></ul><div class="exp-tags"><span class="tag">Administration</span><span class="tag">Data Management</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">📊</div><div><div class="exp-role">Programmer</div><div class="exp-co">The Data Mine · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Aug 2024 – Dec 2025</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Leveraged Python and R for data manipulation, visualization, and evaluation.</li><li>Collaborated with teams to analyze extensive datasets and formulate impactful solutions.</li><li>Engineered statistical models and strategies to address industry-relevant problems.</li></ul><div class="exp-tags"><span class="tag">Python</span><span class="tag">R</span><span class="tag">SQL</span><span class="tag">Statistics</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🤖</div><div><div class="exp-role">Applied AI Developer Intern</div><div class="exp-co">Kairos Technologies</div><div class="exp-loc">Digital Engineering &amp; AI Firm</div></div></div><div class="exp-hr"><span class="badge">Jun 2025 – Jul 2025</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Built full-stack AI chatbot using Python, FastAPI, and Tkinter across 10+ file types with 80%+ extraction accuracy.</li><li>Evaluated GPT-4o, Claude, Gemini, and LLaMA across 30+ prompt scenarios — improving accuracy by 60% and response speed by 40%.</li><li>Designed a data summarization pipeline reducing processing time by 60% for files exceeding 1M rows.</li><li>Engineered multi-user support across 50+ test sessions, reducing session load time by 60%.</li></ul><div class="exp-tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">LLMs</span><span class="tag">Tkinter</span><span class="tag">Pandas</span><span class="tag">OpenAI API</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🖥️</div><div><div class="exp-role">Developer Intern</div><div class="exp-co">Lee and Nee Software · IT Firm</div></div></div><div class="exp-hr"><span class="badge">May 2022 – Jul 2023</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Debugged software and rectified syntax and logic errors across multiple product lines.</li><li>Documented client requirements through market research and interviews; built databases and queries.</li><li>Conducted competitor benchmarking and submitted product improvement reports.</li></ul><div class="exp-tags"><span class="tag">Software Dev</span><span class="tag">Debugging</span><span class="tag">Databases</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">💻</div><div><div class="exp-role">Research Intern</div><div class="exp-co">Funcode · IT Start-up</div></div></div><div class="exp-hr"><span class="badge">Dec 2022 – Jan 2023</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Designed and administered questionnaires to evaluate stress factors, collecting insights from 50+ respondents.</li><li>Leveraged Python and Pandas for data manipulation, visualization, and analysis.</li><li>Presented findings with infographics, highlighting key issues and recommendations.</li></ul><div class="exp-tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Research</span><span class="tag">Data Viz</span></div></div></div></div></div>
+</div>
+<div class="exp-section-label">Leadership &amp; Initiatives<span style="font-size:11px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted2);">(tap a card to expand)</span></div>
+<div class="exp-timeline">
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">👩‍💻</div><div><div class="exp-role">Mentor</div><div class="exp-co">Women in Technology · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Aug 2025 – Present</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Mentoring underrepresented students in STEM, providing guidance on academic paths, internships, and technical skill-building.</li><li>Supporting gender equity and representation through community events, workshops, and networking across engineering and CS at Purdue.</li><li>Connecting members with industry professionals and research opportunities in robotics, ML, and software.</li></ul><div class="exp-tags"><span class="tag">Mentorship</span><span class="tag">Community</span><span class="tag">STEM Equity</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">⚡</div><div><div class="exp-role">Accelerator Program Mentee</div><div class="exp-co">ML@Purdue · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Jan 2026 – May 2026</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Selected as an Accelerator Program Mentee, receiving structured mentorship in applied ML research, project scoping, and technical execution.</li><li>Implemented supervised ML models with feature engineering and evaluation for a robotics-focused project.</li><li>Collaborated with peers on model evaluation pipelines and iterated on project design with mentor feedback.</li></ul><div class="exp-tags"><span class="tag">ML</span><span class="tag">Supervised Learning</span><span class="tag">Feature Engineering</span><span class="tag">Robotics</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🦾</div><div><div class="exp-role">Software Sub-Team Member</div><div class="exp-co">Humanoid Robotics Club · Purdue University</div></div></div><div class="exp-hr"><span class="badge">Aug 2024 – May 2025</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Developed algorithms for humanoid robot control systems ensuring precise movement and coordination.</li><li>Programmed sensor systems to detect and prevent malfunctions in dynamic environments.</li><li>Collaborated with hardware team to synchronize software and mechanical systems.</li></ul><div class="exp-tags"><span class="tag">C++</span><span class="tag">Robotics</span><span class="tag">Sensors</span><span class="tag">Control Systems</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">🛡️</div><div><div class="exp-role">Founder</div><div class="exp-co">CyberShield · Cybersecurity Non-Profit</div></div></div><div class="exp-hr"><span class="badge">Jun 2023 – Jul 2024</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Launched initiative spreading cybersecurity awareness via social media, blogs, and podcasts, reaching 100+ community members.</li><li>Conducted 4 virtual and 2 on-site workshops on cybersecurity and cyberbullying for 50+ students aged 12–18.</li><li>Developed cyber-safety helpline with 10+ volunteers, helping 500+ people with real-time queries.</li></ul><div class="exp-tags"><span class="tag">Founder</span><span class="tag">Non-Profit</span><span class="tag">Cybersecurity</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">👗</div><div><div class="exp-role">Founder</div><div class="exp-co">The Tech Closet · Sustainable Fashion Initiative</div></div></div><div class="exp-hr"><span class="badge">Sep 2022 – Jan 2025</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Founded a technology-driven sustainable fashion initiative combining environmental awareness with community action.</li><li>Spread awareness about the environmental costs of textiles and the importance of reuse and recycling.</li><li>Collected 500+ clothing items and donated them to local shelters.</li></ul><div class="exp-tags"><span class="tag">Founder</span><span class="tag">Sustainability</span><span class="tag">Community</span></div></div></div></div></div>
+<div class="exp-block"><div class="exp-card"><div class="exp-head" onclick="this.closest('.exp-card').classList.toggle('open')"><div class="exp-hl"><div class="exp-icon">📢</div><div><div class="exp-role">Founder</div><div class="exp-co">Digital Provide · Digital Marketing for Non-Profits</div></div></div><div class="exp-hr"><span class="badge">May 2020 – Jul 2024</span><div class="exp-chev">⌄</div></div></div><div class="exp-body"><div class="exp-divider"></div><div class="exp-inner"><ul><li>Managed social media for 7+ non-profits focused on gender equality, mental health, and menstrual equity.</li><li>Built a team of 4 and created 150+ content pieces and 50+ blogs.</li><li>Tracked and analyzed engagement data, improving followers by 30% and community reach by 20% on average.</li></ul><div class="exp-tags"><span class="tag">Founder</span><span class="tag">Social Media</span><span class="tag">Data Analytics</span><span class="tag">Content</span></div></div></div></div></div>
+</div>
+</div>
+</div>
 <div class="page" id="page-projects">
 <div class="page-header"><div class="page-header-grid"></div><div class="eyebrow">Portfolio</div><h1>Projects &amp; <em>Research</em></h1><p class="page-header-sub">Technical builds and published research.</p></div>
 <div class="content">
-  <div style="display:flex;gap:0;margin-bottom:40px;border:1px solid var(--border);border-radius:12px;overflow:hidden;width:fit-content;">
-    <button id="tab-research" onclick="switchTab('research')" style="padding:12px 32px;font-size:13px;font-weight:600;font-family:Manrope,sans-serif;letter-spacing:.05em;cursor:pointer;border:none;background:var(--orange);color:var(--white);transition:.2s">Research</button>
-    <button id="tab-technical" onclick="switchTab('technical')" style="padding:12px 32px;font-size:13px;font-weight:500;font-family:Manrope,sans-serif;letter-spacing:.05em;cursor:pointer;border:none;background:var(--bg2);color:var(--muted);transition:.2s">Technical Projects</button>
-  </div>
-
-  <div id="proj-tab-research">
-    <div class="exp-section-label" style="margin-top:0">Research &amp; Publications</div>
-    <p style="font-size:14px;color:var(--muted);margin-bottom:32px;line-height:1.7">Published research spanning robotics, AI applications, and education.</p>
-    <div>
-      <div class="pub-row"><span class="pub-year">2023</span><div style="flex:1"><div class="pub-title" style="margin-bottom:6px">From Sci-Fi to Reality: The Rise of Chemically-Driven Soft Robots</div><div style="font-size:12px;color:var(--muted);line-height:1.6">Explores the intersection of chemistry and robotics, examining how chemically-actuated soft robots are moving toward real-world applications in medicine, manufacturing, and beyond.</div></div><span class="pub-badge">Natural Sciences Journal</span></div>
-      <div class="pub-row"><span class="pub-year">2023</span><div style="flex:1"><div class="pub-title" style="margin-bottom:6px">Benefits &amp; Uses of AI in the Fashion Industry</div><div style="font-size:12px;color:var(--muted);line-height:1.6">Examines how artificial intelligence is transforming fashion through trend forecasting, supply chain optimization, personalized styling, and sustainable production.</div></div><span class="pub-badge">IJARESM</span></div>
-      <div class="pub-row"><span class="pub-year">2023</span><div style="flex:1"><div class="pub-title" style="margin-bottom:6px">Advanced Personalized Learning in Developing Countries</div><div style="font-size:12px;color:var(--muted);line-height:1.6">Investigates how adaptive learning technologies and AI-driven platforms can bridge the education gap in low-resource settings.</div></div><span class="pub-badge">IJARESM</span></div>
-    </div>
-  </div>
-
-  <div id="proj-tab-technical" style="display:none">
-    <div class="exp-section-label" style="margin-top:0">Technical Projects</div>
-    <div class="proj-grid" style="margin-top:24px;">
-      <div class="pcard wide"><div class="pvisual"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="10" cy="38" r="4" stroke="currentColor" stroke-width="2"/><path d="M10 34V24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10 24L24 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="18" r="3" stroke="currentColor" stroke-width="2"/><path d="M24 18L36 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="36" cy="14" r="2.5" stroke="currentColor" stroke-width="2"/><path d="M36 14L40 10M36 14L40 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><div class="pcontent"><div class="pn">001</div><div class="ptitle">Fanuc Metal Sorter</div><p class="pdesc">Built a fully automated metal sorting workflow using a Fanuc industrial robot, metal detection sensor, embedded I/O, and real-time indicator lights. The system identifies objects and executes pick-and-place sorting without manual intervention.</p><div class="ptags"><span class="tag">Fanuc Robot</span><span class="tag">Automation</span><span class="tag">Metal Sensing</span><span class="tag">Embedded I/O</span><span class="tag">Industrial Robotics</span></div></div></div>
-      <div class="pcard"><div class="pvisual"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="10" cy="38" r="4" stroke="currentColor" stroke-width="2"/><path d="M10 34V24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10 24L24 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="18" r="3" stroke="currentColor" stroke-width="2"/><path d="M24 18L36 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="36" cy="14" r="2.5" stroke="currentColor" stroke-width="2"/><path d="M36 14L40 10M36 14L40 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><div class="pn">002</div><div class="ptitle">Yamaha Pick &amp; Place</div><p class="pdesc">Programmed a Yamaha industrial robot for repeatable pick-and-place operations, focusing on precise positioning, motion sequencing, and reliable automation behavior in a controlled robotics lab environment.</p><div class="ptags"><span class="tag">Yamaha Robot</span><span class="tag">Motion Planning</span><span class="tag">Automation</span><span class="tag">Robotics</span></div></div>
-      <div class="pcard wide"><div class="pvisual"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="14" r="2" fill="currentColor"/><circle cx="16" cy="26" r="2" fill="currentColor"/><circle cx="32" cy="26" r="2" fill="currentColor"/><circle cx="24" cy="34" r="2" fill="currentColor"/><path d="M24 14L16 26M24 14L32 26M16 26L24 34M32 26L24 34M16 26L32 26" stroke="currentColor" stroke-width="1.5"/></svg></div><div class="pcontent"><div class="pn">003</div><div class="ptitle">AI Literacy Website</div><p class="pdesc">Built an interactive AI education platform with readiness assessment logic, scenario-based questions, personalized resource recommendations, and browser-based progress tracking using HTML, CSS, JavaScript, and LocalStorage.</p><div class="ptags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">LocalStorage</span><span class="tag">AI Education</span></div><div class="project-links"><a class="project-link" href="https://github.com/shanvi-nevatia6/ai-certification-website" target="_blank">GitHub ↗</a><a class="project-link" href="https://shanvi-nevatia6.github.io/ai-certification-website/" target="_blank">Live Site ↗</a></div></div></div>
-      <div class="pcard wide"><div class="pvisual"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 12h32a2 2 0 012 2v16a2 2 0 01-2 2H20l-8 6v-6h-4a2 2 0 01-2-2V14a2 2 0 012-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="16" cy="22" r="1.5" fill="currentColor"/><circle cx="24" cy="22" r="1.5" fill="currentColor"/><circle cx="32" cy="22" r="1.5" fill="currentColor"/></svg></div><div class="pcontent"><div class="pn">004</div><div class="ptitle">Java Chat Application</div><p class="pdesc">Developed a real-time messaging application in Java with secure user authentication, session management, and a responsive Swing-based GUI. Designed a multithreaded socket architecture to support simultaneous client connections.</p><div class="ptags"><span class="tag">Java</span><span class="tag">Swing</span><span class="tag">Sockets</span><span class="tag">Multithreading</span><span class="tag">Authentication</span></div><div class="project-links"><a class="project-link" href="https://github.com/shanvi-nevatia6/java-chat-application" target="_blank">GitHub ↗</a></div></div></div>
-      <div class="pcard"><div class="pvisual"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 24h8l4-12 6 20 4-14 3 6h13" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="pn">005</div><div class="ptitle">MedConnect</div><p class="pdesc">Built a healthcare dashboard integrating symptom tracking, vital monitoring, appointment data, and patient-facing reporting workflows. Earned Special Mention and placed in the top 15 out of 200 hackathon submissions.</p><div class="ptags"><span class="tag">Python</span><span class="tag">Healthcare</span><span class="tag">Dashboard</span><span class="tag">GUI</span><span class="tag">Data Tracking</span></div><div class="project-links"><a class="project-link" href="https://github.com/shanvi-nevatia6/medconnect" target="_blank">GitHub ↗</a></div></div>
-      <div class="pcard wide"><div class="pvisual"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 4v40" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M10 8h6v6h6V8h6v6h-6v6h6v6h-6v-6h-6v6h-6V20h6v-6h-6V8z" fill="currentColor"/></svg></div><div class="pcontent"><div class="pn">006</div><div class="ptitle">F1 Circuit Race System</div><p class="pdesc">Led a 10-member team to design an F1-style RC race system using Arduino, lasers, LDR sensors, and Python-based race logic to capture real-time lap results and support automated race outcome tracking.</p><div class="ptags"><span class="tag">Arduino</span><span class="tag">Python</span><span class="tag">Sensors</span><span class="tag">LDR</span><span class="tag">Team Lead</span></div><div class="project-links"><a class="project-link" href="https://github.com/shanvi-nevatia6/f1-circuit-race-system" target="_blank">GitHub ↗</a></div></div></div>
-      <div class="pcard wide"><div class="pvisual"><svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="6" y="16" width="36" height="18" rx="9" stroke="currentColor" stroke-width="2"/><path d="M14 22v6M11 25h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="30" cy="22" r="1.8" fill="currentColor"/><circle cx="35" cy="27" r="1.8" fill="currentColor"/></svg></div><div class="pcontent"><div class="pn">007</div><div class="ptitle">Python Game Suite</div><p class="pdesc">Created a terminal-based Python game suite featuring Number Guessing, Bomb Defuse, and Tic Tac Toe, with difficulty levels, score tracking, prize logic, and player profile storage across multiple gameplay sessions.</p><div class="ptags"><span class="tag">Python</span><span class="tag">Game Logic</span><span class="tag">Terminal App</span><span class="tag">Profile Storage</span></div><div class="project-links"><a class="project-link" href="https://github.com/shanvi-nevatia6/python-game-suite" target="_blank">GitHub ↗</a></div></div></div>
-    </div>
-  </div>
+<div style="display:flex;gap:0;margin-bottom:40px;border:1px solid var(--border);border-radius:12px;overflow:hidden;width:fit-content;">
+<button id="tab-research" onclick="switchTab('research')" style="padding:12px 32px;font-size:13px;font-weight:600;font-family:Manrope,sans-serif;letter-spacing:.05em;cursor:pointer;border:none;background:var(--orange);color:var(--white);transition:.2s">Research</button>
+<button id="tab-technical" onclick="switchTab('technical')" style="padding:12px 32px;font-size:13px;font-weight:500;font-family:Manrope,sans-serif;letter-spacing:.05em;cursor:pointer;border:none;background:var(--bg2);color:var(--muted);transition:.2s">Technical Projects</button>
+</div>
+<div id="proj-tab-research">
+<div class="exp-section-label" style="margin-top:0">Research &amp; Publications</div>
+<p style="font-size:14px;color:var(--muted);margin-bottom:32px;line-height:1.7">Published research spanning robotics, AI applications, and education.</p>
+<div>
+<div class="pub-row"><span class="pub-year">2023</span><div style="flex:1"><div class="pub-title" style="margin-bottom:6px">From Sci-Fi to Reality: The Rise of Chemically-Driven Soft Robots</div><div style="font-size:12px;color:var(--muted);line-height:1.6">Explores the intersection of chemistry and robotics, examining how chemically-actuated soft robots are moving toward real-world applications in medicine, manufacturing, and beyond.</div></div><span class="pub-badge">Natural Sciences Journal</span></div>
+<div class="pub-row"><span class="pub-year">2023</span><div style="flex:1"><div class="pub-title" style="margin-bottom:6px">Benefits &amp; Uses of AI in the Fashion Industry</div><div style="font-size:12px;color:var(--muted);line-height:1.6">Examines how artificial intelligence is transforming fashion through trend forecasting, supply chain optimization, personalized styling, and sustainable production.</div></div><span class="pub-badge">IJARESM</span></div>
+<div class="pub-row"><span class="pub-year">2023</span><div style="flex:1"><div class="pub-title" style="margin-bottom:6px">Advanced Personalized Learning in Developing Countries</div><div style="font-size:12px;color:var(--muted);line-height:1.6">Investigates how adaptive learning technologies and AI-driven platforms can bridge the education gap in low-resource settings.</div></div><span class="pub-badge">IJARESM</span></div>
 </div>
 </div>
-
+<div id="proj-tab-technical" style="display:none">
+<div class="exp-section-label" style="margin-top:0">Technical Projects</div>
+<div class="proj-grid" style="margin-top:24px;">
+<div class="pcard wide"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="10" cy="38" r="4" stroke="currentColor" stroke-width="2"></circle><path d="M10 34V24" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><path d="M10 24L24 18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="24" cy="18" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M24 18L36 14" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="36" cy="14" r="2.5" stroke="currentColor" stroke-width="2"></circle><path d="M36 14L40 10M36 14L40 18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg></div><div class="pcontent"><div class="pn">001</div><div class="ptitle">Fanuc Metal Sorter</div><p class="pdesc">Programmed a FANUC industrial robot to identify and sort metal parts using metal detection and embedded I/O. Integrated a custom CAD-designed gripper for automated pick-and-place handling and tested sorting repeatability.</p><div class="ptags"><span class="tag">Fanuc Robot</span><span class="tag">Automation</span><span class="tag">Metal Sensing</span><span class="tag">Embedded I/O</span><span class="tag">Industrial Robotics</span></div></div></div>
+<div class="pcard"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="10" cy="38" r="4" stroke="currentColor" stroke-width="2"></circle><path d="M10 34V24" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><path d="M10 24L24 18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="24" cy="18" r="3" stroke="currentColor" stroke-width="2"></circle><path d="M24 18L36 14" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="36" cy="14" r="2.5" stroke="currentColor" stroke-width="2"></circle><path d="M36 14L40 10M36 14L40 18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path></svg></div><div class="pn">002</div><div class="ptitle">Yamaha Pick &amp; Place</div><p class="pdesc">Programmed a Yamaha industrial robot for repeatable pick-and-place operations and designed a custom CAD gripper. Configured motion and positioning, optimized speed and acceleration, and tested repeatability.</p><div class="ptags"><span class="tag">Yamaha Robot</span><span class="tag">Motion Planning</span><span class="tag">Automation</span><span class="tag">Robotics</span></div></div>
+<div class="pcard wide"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2"></circle><circle cx="24" cy="14" fill="currentColor" r="2"></circle><circle cx="16" cy="26" fill="currentColor" r="2"></circle><circle cx="32" cy="26" fill="currentColor" r="2"></circle><circle cx="24" cy="34" fill="currentColor" r="2"></circle><path d="M24 14L16 26M24 14L32 26M16 26L24 34M32 26L24 34M16 26L32 26" stroke="currentColor" stroke-width="1.5"></path></svg></div><div class="pcontent"><div class="pn">003</div><div class="ptitle">AI Literacy Website</div><p class="pdesc">Built an interactive AI education platform with readiness assessment logic, scenario-based questions, personalized resource recommendations, and browser-based progress tracking using HTML, CSS, JavaScript, and LocalStorage.</p><div class="ptags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">LocalStorage</span><span class="tag">AI Education</span></div><div class="project-links"><a class="project-link" href="https://github.com/shanvi-nevatia6/ai-certification-website" target="_blank">GitHub ↗</a><a class="project-link" href="https://shanvi-nevatia6.github.io/ai-certification-website/" target="_blank">Live Site ↗</a></div></div></div>
+<div class="pcard wide"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M8 12h32a2 2 0 012 2v16a2 2 0 01-2 2H20l-8 6v-6h-4a2 2 0 01-2-2V14a2 2 0 012-2z" stroke="currentColor" stroke-linejoin="round" stroke-width="2"></path><circle cx="16" cy="22" fill="currentColor" r="1.5"></circle><circle cx="24" cy="22" fill="currentColor" r="1.5"></circle><circle cx="32" cy="22" fill="currentColor" r="1.5"></circle></svg></div><div class="pcontent"><div class="pn">004</div><div class="ptitle">Java Chat Application</div><p class="pdesc">Developed a real-time messaging application in Java with secure user authentication, session management, and a responsive Swing-based GUI. Designed a multithreaded socket architecture to support simultaneous client connections.</p><div class="ptags"><span class="tag">Java</span><span class="tag">Swing</span><span class="tag">Sockets</span><span class="tag">Multithreading</span><span class="tag">Authentication</span></div><div class="project-links"><a class="project-link" href="https://github.com/shanvi-nevatia6/java-chat-application" target="_blank">GitHub ↗</a></div></div></div>
+<div class="pcard"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M6 24h8l4-12 6 20 4-14 3 6h13" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"></path></svg></div><div class="pn">005</div><div class="ptitle">MedConnect</div><p class="pdesc">Built a healthcare dashboard integrating symptom tracking, vital monitoring, appointment data, and patient-facing reporting workflows. Earned Special Mention and placed in the top 15 out of 200 hackathon submissions.</p><div class="ptags"><span class="tag">Python</span><span class="tag">Healthcare</span><span class="tag">Dashboard</span><span class="tag">GUI</span><span class="tag">Data Tracking</span></div><div class="project-links"><a class="project-link" href="https://github.com/shanvi-nevatia6/medconnect" target="_blank">GitHub ↗</a></div></div>
+<div class="pcard wide"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M10 4v40" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><path d="M10 8h6v6h6V8h6v6h-6v6h6v6h-6v-6h-6v6h-6V20h6v-6h-6V8z" fill="currentColor"></path></svg></div><div class="pcontent"><div class="pn">006</div><div class="ptitle">F1 Circuit Race System</div><p class="pdesc">Led a 10-member team to design an F1-style RC race system using Arduino, lasers, LDR sensors, and Python-based race logic to capture real-time lap results and support automated race outcome tracking.</p><div class="ptags"><span class="tag">Arduino</span><span class="tag">Python</span><span class="tag">Sensors</span><span class="tag">LDR</span><span class="tag">Team Lead</span></div><div class="project-links"><a class="project-link" href="https://github.com/shanvi-nevatia6/f1-circuit-race-system" target="_blank">GitHub ↗</a></div></div></div>
+<div class="pcard wide"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect height="18" rx="9" stroke="currentColor" stroke-width="2" width="36" x="6" y="16"></rect><path d="M14 22v6M11 25h6" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="30" cy="22" fill="currentColor" r="1.8"></circle><circle cx="35" cy="27" fill="currentColor" r="1.8"></circle></svg></div><div class="pcontent"><div class="pn">007</div><div class="ptitle">Python Game Suite</div><p class="pdesc">Created a terminal-based Python game suite featuring Number Guessing, Bomb Defuse, and Tic Tac Toe, with difficulty levels, score tracking, prize logic, and player profile storage across multiple gameplay sessions.</p><div class="ptags"><span class="tag">Python</span><span class="tag">Game Logic</span><span class="tag">Terminal App</span><span class="tag">Profile Storage</span></div><div class="project-links"><a class="project-link" href="https://github.com/shanvi-nevatia6/python-game-suite" target="_blank">GitHub ↗</a></div></div></div>
+<div class="pcard"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect height="34" rx="7" stroke="currentColor" stroke-width="2" width="34" x="7" y="7"></rect><path d="M15 25h18M24 15v18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2"></circle></svg></div><div class="pcontent"><div class="pn">008</div><div class="ptitle">CIFAR-10 CNN Image Classification</div><p class="pdesc">Benchmarked six CNN architectures on the CIFAR-10 dataset, evaluating network depth, dropout, and image augmentation. Achieved 82.97% recorded test accuracy compared with 67.88% for the baseline model.</p><div class="ptags"><span class="tag">Python</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">CNNs</span><span class="tag">Deep Learning</span></div></div></div><div class="pcard"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect height="34" rx="7" stroke="currentColor" stroke-width="2" width="34" x="7" y="7"></rect><path d="M15 25h18M24 15v18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2"></circle></svg></div><div class="pcontent"><div class="pn">009</div><div class="ptitle">Computer Vision &amp; Image Processing</div><p class="pdesc">Developed image-processing workflows involving RGB-channel extraction, histogram analysis, grayscale conversion, and Otsu thresholding. Implemented Sobel/Canny edge detection and image segmentation to extract object boundaries and analyze image regions.</p><div class="ptags"><span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">MATLAB</span><span class="tag">Image Processing</span></div></div></div><div class="pcard"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect height="34" rx="7" stroke="currentColor" stroke-width="2" width="34" x="7" y="7"></rect><path d="M15 25h18M24 15v18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2"></circle></svg></div><div class="pcontent"><div class="pn">010</div><div class="ptitle">Vision-Based Dimensional Measurement</div><p class="pdesc">Developed a pixel-to-physical measurement regression model to estimate real-world object dimensions from image measurements. Achieved an R² value of 0.9749.</p><div class="ptags"><span class="tag">MATLAB</span><span class="tag">Computer Vision</span><span class="tag">Linear Regression</span></div></div></div><div class="pcard"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect height="34" rx="7" stroke="currentColor" stroke-width="2" width="34" x="7" y="7"></rect><path d="M15 25h18M24 15v18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2"></circle></svg></div><div class="pcontent"><div class="pn">011</div><div class="ptitle">Automated Chip Inspection</div><p class="pdesc">Implemented image-processing workflows for chip identification, corner-groove detection, and region-of-interest extraction. Applied Otsu thresholding, noise removal, and connected-component analysis for automated pin detection.</p><div class="ptags"><span class="tag">MATLAB</span><span class="tag">Image Processing</span><span class="tag">ROI Extraction</span><span class="tag">Connected Components</span></div></div></div><div class="pcard"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect height="34" rx="7" stroke="currentColor" stroke-width="2" width="34" x="7" y="7"></rect><path d="M15 25h18M24 15v18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2"></circle></svg></div><div class="pcontent"><div class="pn">012</div><div class="ptitle">Six-DoF Robotic Arm Simulation</div><p class="pdesc">Designed and modeled a six-degree-of-freedom robotic manipulator using eight STL components and modified Denavit-Hartenberg frames. Developed MATLAB forward-kinematics simulations and integrated the CAD assembly with robotic joint configurations.</p><div class="ptags"><span class="tag">MATLAB</span><span class="tag">Fusion 360</span><span class="tag">Robot Kinematics</span><span class="tag">Dynamics</span><span class="tag">CAD</span></div></div></div><div class="pcard"><div class="pvisual"><svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect height="34" rx="7" stroke="currentColor" stroke-width="2" width="34" x="7" y="7"></rect><path d="M15 25h18M24 15v18" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path><circle cx="24" cy="24" r="4" stroke="currentColor" stroke-width="2"></circle></svg></div><div class="pcontent"><div class="pn">013</div><div class="ptitle">LEGO Collection Tracker</div><p class="pdesc">Developed a Java-based desktop application to manage LEGO collections, inventory, and build status. Implemented CRUD functionality, input validation, and persistent SQLite storage.</p><div class="ptags"><span class="tag">Java</span><span class="tag">Swing</span><span class="tag">SQLite</span><span class="tag">Object-Oriented Programming</span></div></div></div></div>
+</div>
+</div>
+</div>
 <div class="page" id="page-skills">
 <div class="page-header"><div class="page-header-grid"></div><div class="eyebrow">Toolkit</div><h1>Skills &amp; <em>Technologies</em></h1><p class="page-header-sub">Built through real projects, internships, and coursework.</p></div>
-
 <div class="content">
-  <div class="skill-section">
-    <div class="skill-sec-title"><span>Languages</span></div>
-    <div class="logos-grid">
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"/><div class="lname">Python</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C"/><div class="lname">C</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++"/><div class="lname">C++</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java"/><div class="lname">Java</div></div>
-      <div class="logo-item"><div class="logo-text">SQL</div><div class="lname">SQL</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg" alt="R"/><div class="lname">R</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" alt="MATLAB"/><div class="lname">MATLAB</div></div>
-      <div class="logo-item"><div class="logo-text">TeX</div><div class="lname">LaTeX</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino"/><div class="lname">Arduino</div></div>
-      <div class="logo-item"><div class="logo-text">PLC</div><div class="lname">PLC Programming</div></div>
-      <div class="logo-item"><div class="logo-text">LD</div><div class="lname">Ladder Logic</div></div>
-    </div>
-  </div>
-
-  <div class="skill-section">
-    <div class="skill-sec-title"><span>AI, Computer Vision &amp; Manufacturing Analytics</span></div>
-    <div class="logos-grid">
-      <div class="logo-item"><div class="logo-text">SL</div><div class="lname">Supervised Learning</div></div>
-      <div class="logo-item"><div class="logo-text">FE</div><div class="lname">Feature Engineering</div></div>
-      <div class="logo-item"><div class="logo-text">ME</div><div class="lname">Model Evaluation</div></div>
-      <div class="logo-item"><div class="logo-text">TSF</div><div class="lname">Time-Series Forecasting</div></div>
-      <div class="logo-item"><div class="logo-text">LLM</div><div class="lname">LLM Benchmarking</div></div>
-      <div class="logo-item"><div class="logo-text">PE</div><div class="lname">Prompt Engineering</div></div>
-      <div class="logo-item"><div class="logo-text">NLP</div><div class="lname">NLP Concepts</div></div>
-      <div class="logo-item"><div class="logo-text">AGT</div><div class="lname">AI Agent Evaluation</div></div>
-      <div class="logo-item"><div class="logo-text">CV</div><div class="lname">Computer Vision</div></div>
-    </div>
-  </div>
-
-  <div class="skill-section">
-    <div class="skill-sec-title"><span>AI/ML Libraries, Frameworks &amp; APIs</span></div>
-    <div class="logos-grid">
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="NumPy"/><div class="lname">NumPy</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="Pandas"/><div class="lname">Pandas</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" alt="PyTorch"/><div class="lname">PyTorch</div></div>
-      <div class="logo-item"><div class="logo-text">MPL</div><div class="lname">Matplotlib</div></div>
-      <div class="logo-item"><div class="logo-text">HF</div><div class="lname">Hugging Face</div></div>
-      <div class="logo-item"><div class="logo-text">Geo</div><div class="lname">GeoPandas</div></div>
-      <div class="logo-item"><div class="logo-text">SK</div><div class="lname">Scikit-Learn</div></div>
-      <div class="logo-item"><div class="logo-text">PD</div><div class="lname">Pydantic</div></div>
-      <div class="logo-item"><div class="logo-text">TK</div><div class="lname">Tkinter</div></div>
-      <div class="logo-item"><div class="logo-text">AI</div><div class="lname">OpenAI API</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI"/><div class="lname">FastAPI</div></div>
-      <div class="logo-item"><div class="logo-text">API</div><div class="lname">REST APIs</div></div>
-    </div>
-  </div>
-
-  <div class="skill-section">
-    <div class="skill-sec-title"><span>Data Engineering &amp; Visualization</span></div>
-    <div class="logos-grid">
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL"/><div class="lname">PostgreSQL</div></div>
-      <div class="logo-item"><div class="logo-text">GIS</div><div class="lname">PostGIS</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="JupyterLab"/><div class="lname">JupyterLab</div></div>
-      <div class="logo-item"><div class="logo-text">BI</div><div class="lname">Power BI</div></div>
-      <div class="logo-item"><div class="logo-text">Tb</div><div class="lname">Tableau</div></div>
-      <div class="logo-item"><div class="logo-text">SPSS</div><div class="lname">SPSS</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" alt="Supabase"/><div class="lname">Supabase</div></div>
-      <div class="logo-item"><div class="logo-text">DP</div><div class="lname">Data Pipelines</div></div>
-      <div class="logo-item"><div class="logo-text">DV</div><div class="lname">Data Validation</div></div>
-      <div class="logo-item"><div class="logo-text">GEO</div><div class="lname">Geospatial Data</div></div>
-      <div class="logo-item"><div class="logo-text">DST</div><div class="lname">Data Storytelling</div></div>
-    </div>
-  </div>
-
-  <div class="skill-section">
-    <div class="skill-sec-title"><span>Engineering &amp; Developer Tools</span></div>
-    <div class="logos-grid">
-      <div class="logo-item"><div class="logo-text">FNC</div><div class="lname">FANUC Robots</div></div>
-      <div class="logo-item"><div class="logo-text">YMH</div><div class="lname">Yamaha Robots</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ros/ros-original.svg" alt="ROS2"/><div class="lname">ROS2</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" alt="Sensors"/><div class="lname">Sensor Integration</div></div>
-      <div class="logo-item"><div class="logo-text">SW</div><div class="lname">SolidWorks</div></div>
-      <div class="logo-item"><div class="logo-text">NX</div><div class="lname">Siemens NX</div></div>
-      <div class="logo-item"><div class="logo-text">IA</div><div class="lname">Industrial Automation</div></div>
-      <div class="logo-item"><div class="logo-text">A&amp;S</div><div class="lname">Actuation &amp; Sensing</div></div>
-      <div class="logo-item"><div class="logo-text">K&amp;D</div><div class="lname">Kinematics &amp; Dynamics</div></div>
-      <div class="logo-item"><div class="logo-text">CTL</div><div class="lname">Control Systems</div></div>
-      <div class="logo-item"><div class="logo-text">CAD</div><div class="lname">CAD Assemblies</div></div>
-      <div class="logo-item"><div class="logo-text">S5K</div><div class="lname">Studio 5000</div></div>
-      <div class="logo-item"><div class="logo-text">PX</div><div class="lname">PLCnext Engineer</div></div>
-      <div class="logo-item"><div class="logo-text">EP</div><div class="lname">EPLAN</div></div>
-      <div class="logo-item"><div class="logo-text">FT</div><div class="lname">FactoryTalk</div></div>
-      <div class="logo-item"><div class="logo-text">FIK</div><div class="lname">Forward &amp; Inverse Kinematics</div></div>
-      <div class="logo-item"><div class="logo-text">TRJ</div><div class="lname">Trajectory Planning</div></div>
-      <div class="logo-item"><div class="logo-text">SIM</div><div class="lname">Robot Modeling &amp; Simulation</div></div>
-      <div class="logo-item"><div class="logo-text">SLAM</div><div class="lname">SLAM</div></div>
-      <div class="logo-item"><div class="logo-text">ISM</div><div class="lname">Isaac Sim</div></div>
-      <div class="logo-item"><div class="logo-text">PP</div><div class="lname">Path Planning</div></div>
-      <div class="logo-item"><div class="logo-text">PID</div><div class="lname">PID Control</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git"/><div class="lname">Git</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" style="filter:invert(1) brightness(.75)"/><div class="lname">GitHub</div></div>
-      <div class="logo-item"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma"/><div class="lname">Figma</div></div>
-      <div class="logo-item"><div class="logo-text">ANV</div><div class="lname">Anvil</div></div>
-    </div>
-  </div>
-
-  <div class="skill-section">
-    <div class="skill-sec-title"><span>Product, Strategy &amp; Communication</span></div>
-    <div class="logos-grid">
-      <div class="logo-item"><div class="logo-emoji">🧩</div><div class="lname">Product Thinking</div></div>
-      <div class="logo-item"><div class="logo-emoji">👥</div><div class="lname">User Research</div></div>
-      <div class="logo-item"><div class="logo-emoji">📊</div><div class="lname">Market Research</div></div>
-      <div class="logo-item"><div class="logo-emoji">🔍</div><div class="lname">Competitive Analysis</div></div>
-      <div class="logo-item"><div class="logo-emoji">🤖</div><div class="lname">AI Solution Scoping</div></div>
-      <div class="logo-item"><div class="logo-emoji">♟️</div><div class="lname">Strategic Analysis</div></div>
-      <div class="logo-item"><div class="logo-emoji">📚</div><div class="lname">Research Synthesis</div></div>
-      <div class="logo-item"><div class="logo-emoji">📝</div><div class="lname">Technical Documentation</div></div>
-      <div class="logo-item"><div class="logo-emoji">🤝</div><div class="lname">Stakeholder Communication</div></div>
-      <div class="logo-item"><div class="logo-emoji">🔗</div><div class="lname">Cross-functional Collaboration</div></div>
-    </div>
-  </div>
+<div class="skill-section">
+<div class="skill-sec-title"><span>Languages</span></div>
+<div class="logos-grid">
+<div class="logo-item"><img alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/><div class="lname">Python</div></div>
+<div class="logo-item"><img alt="C" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg"/><div class="lname">C</div></div>
+<div class="logo-item"><img alt="C++" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"/><div class="lname">C++</div></div>
+<div class="logo-item"><img alt="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/><div class="lname">Java</div></div>
+<div class="logo-item"><div class="logo-text">SQL</div><div class="lname">SQL</div></div>
+<div class="logo-item"><img alt="R" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/r/r-original.svg"/><div class="lname">R</div></div>
+<div class="logo-item"><img alt="MATLAB" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg"/><div class="lname">MATLAB</div></div>
+<div class="logo-item"><div class="logo-text">TeX</div><div class="lname">LaTeX</div></div>
+<div class="logo-item"><img alt="Arduino" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg"/><div class="lname">Arduino</div></div>
+<div class="logo-item"><div class="logo-text">PLC</div><div class="lname">PLC Programming</div></div>
+<div class="logo-item"><div class="logo-text">LD</div><div class="lname">Ladder Logic</div></div>
+<div class="logo-item"><div class="logo-text">H</div><div class="lname">HTML</div></div><div class="logo-item"><div class="logo-text">C</div><div class="lname">CSS</div></div><div class="logo-item"><div class="logo-text">J</div><div class="lname">JavaScript</div></div></div>
 </div>
-
+<div class="skill-section">
+<div class="skill-sec-title"><span>AI, Computer Vision &amp; Manufacturing Analytics</span></div>
+<div class="logos-grid">
+<div class="logo-item"><div class="logo-text">SL</div><div class="lname">Supervised Learning</div></div>
+<div class="logo-item"><div class="logo-text">FE</div><div class="lname">Feature Engineering</div></div>
+<div class="logo-item"><div class="logo-text">ME</div><div class="lname">Model Evaluation</div></div>
+<div class="logo-item"><div class="logo-text">TSF</div><div class="lname">Time-Series Forecasting</div></div>
+<div class="logo-item"><div class="logo-text">LLM</div><div class="lname">LLM Benchmarking</div></div>
+<div class="logo-item"><div class="logo-text">PE</div><div class="lname">Prompt Engineering</div></div>
+<div class="logo-item"><div class="logo-text">NLP</div><div class="lname">NLP Concepts</div></div>
+<div class="logo-item"><div class="logo-text">AGT</div><div class="lname">AI Agent Evaluation</div></div>
+<div class="logo-item"><div class="logo-text">CV</div><div class="lname">Computer Vision</div></div>
+<div class="logo-item"><div class="logo-text">C</div><div class="lname">CNNs</div></div><div class="logo-item"><div class="logo-text">IP</div><div class="lname">Image Processing</div></div><div class="logo-item"><div class="logo-text">IS</div><div class="lname">Image Segmentation</div></div><div class="logo-item"><div class="logo-text">IA</div><div class="lname">Image Augmentation</div></div></div>
 </div>
-
+<div class="skill-section">
+<div class="skill-sec-title"><span>AI/ML Libraries, Frameworks &amp; APIs</span></div>
+<div class="logos-grid">
+<div class="logo-item"><img alt="NumPy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg"/><div class="lname">NumPy</div></div>
+<div class="logo-item"><img alt="Pandas" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"/><div class="lname">Pandas</div></div>
+<div class="logo-item"><img alt="PyTorch" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg"/><div class="lname">PyTorch</div></div>
+<div class="logo-item"><div class="logo-text">MPL</div><div class="lname">Matplotlib</div></div>
+<div class="logo-item"><div class="logo-text">HF</div><div class="lname">Hugging Face</div></div>
+<div class="logo-item"><div class="logo-text">Geo</div><div class="lname">GeoPandas</div></div>
+<div class="logo-item"><div class="logo-text">SK</div><div class="lname">Scikit-Learn</div></div>
+<div class="logo-item"><div class="logo-text">PD</div><div class="lname">Pydantic</div></div>
+<div class="logo-item"><div class="logo-text">TK</div><div class="lname">Tkinter</div></div>
+<div class="logo-item"><div class="logo-text">AI</div><div class="lname">OpenAI API</div></div>
+<div class="logo-item"><img alt="FastAPI" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg"/><div class="lname">FastAPI</div></div>
+<div class="logo-item"><div class="logo-text">API</div><div class="lname">REST APIs</div></div>
+<div class="logo-item"><div class="logo-text">T</div><div class="lname">TensorFlow</div></div><div class="logo-item"><div class="logo-text">K</div><div class="lname">Keras</div></div><div class="logo-item"><div class="logo-text">O</div><div class="lname">OpenCV</div></div><div class="logo-item"><div class="logo-text">S</div><div class="lname">Streamlit</div></div><div class="logo-item"><div class="logo-text">S</div><div class="lname">SQLite</div></div></div>
+</div>
+<div class="skill-section">
+<div class="skill-sec-title"><span>Data Engineering &amp; Visualization</span></div>
+<div class="logos-grid">
+<div class="logo-item"><img alt="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"/><div class="lname">PostgreSQL</div></div>
+<div class="logo-item"><div class="logo-text">GIS</div><div class="lname">PostGIS</div></div>
+<div class="logo-item"><img alt="JupyterLab" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg"/><div class="lname">JupyterLab</div></div>
+<div class="logo-item"><div class="logo-text">BI</div><div class="lname">Power BI</div></div>
+<div class="logo-item"><div class="logo-text">Tb</div><div class="lname">Tableau</div></div>
+<div class="logo-item"><div class="logo-text">SPSS</div><div class="lname">SPSS</div></div>
+<div class="logo-item"><img alt="Supabase" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg"/><div class="lname">Supabase</div></div>
+<div class="logo-item"><div class="logo-text">DP</div><div class="lname">Data Pipelines</div></div>
+<div class="logo-item"><div class="logo-text">DV</div><div class="lname">Data Validation</div></div>
+<div class="logo-item"><div class="logo-text">GEO</div><div class="lname">Geospatial Data</div></div>
+<div class="logo-item"><div class="logo-text">DST</div><div class="lname">Data Storytelling</div></div>
+<div class="logo-item"><div class="logo-text">MA</div><div class="lname">Microsoft Azure</div></div><div class="logo-item"><div class="logo-text">ABS</div><div class="lname">Azure Blob Storage</div></div><div class="logo-item"><div class="logo-text">AAS</div><div class="lname">Azure App Services</div></div><div class="logo-item"><div class="logo-text">GA</div><div class="lname">GitHub Actions</div></div></div>
+</div>
+<div class="skill-section">
+<div class="skill-sec-title"><span>Engineering &amp; Developer Tools</span></div>
+<div class="logos-grid">
+<div class="logo-item"><div class="logo-text">FNC</div><div class="lname">FANUC Robots</div></div>
+<div class="logo-item"><div class="logo-text">YMH</div><div class="lname">Yamaha Robots</div></div>
+<div class="logo-item"><img alt="ROS2" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ros/ros-original.svg"/><div class="lname">ROS2</div></div>
+<div class="logo-item"><img alt="Sensors" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg"/><div class="lname">Sensor Integration</div></div>
+<div class="logo-item"><div class="logo-text">SW</div><div class="lname">SolidWorks</div></div>
+<div class="logo-item"><div class="logo-text">NX</div><div class="lname">Siemens NX</div></div>
+<div class="logo-item"><div class="logo-text">IA</div><div class="lname">Industrial Automation</div></div>
+<div class="logo-item"><div class="logo-text">A&amp;S</div><div class="lname">Actuation &amp; Sensing</div></div>
+<div class="logo-item"><div class="logo-text">K&amp;D</div><div class="lname">Kinematics &amp; Dynamics</div></div>
+<div class="logo-item"><div class="logo-text">CTL</div><div class="lname">Control Systems</div></div>
+<div class="logo-item"><div class="logo-text">CAD</div><div class="lname">CAD Assemblies</div></div>
+<div class="logo-item"><div class="logo-text">S5K</div><div class="lname">Studio 5000</div></div>
+<div class="logo-item"><div class="logo-text">PX</div><div class="lname">PLCnext Engineer</div></div>
+<div class="logo-item"><div class="logo-text">EP</div><div class="lname">EPLAN</div></div>
+<div class="logo-item"><div class="logo-text">FT</div><div class="lname">FactoryTalk</div></div>
+<div class="logo-item"><div class="logo-text">FIK</div><div class="lname">Forward &amp; Inverse Kinematics</div></div>
+<div class="logo-item"><div class="logo-text">TRJ</div><div class="lname">Trajectory Planning</div></div>
+<div class="logo-item"><div class="logo-text">SIM</div><div class="lname">Robot Modeling &amp; Simulation</div></div>
+<div class="logo-item"><div class="logo-text">SLAM</div><div class="lname">SLAM</div></div>
+<div class="logo-item"><div class="logo-text">ISM</div><div class="lname">Isaac Sim</div></div>
+<div class="logo-item"><div class="logo-text">PP</div><div class="lname">Path Planning</div></div>
+<div class="logo-item"><div class="logo-text">PID</div><div class="lname">PID Control</div></div>
+<div class="logo-item"><img alt="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/><div class="lname">Git</div></div>
+<div class="logo-item"><img alt="GitHub" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" style="filter:invert(1) brightness(.75)"/><div class="lname">GitHub</div></div>
+<div class="logo-item"><img alt="Figma" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg"/><div class="lname">Figma</div></div>
+<div class="logo-item"><div class="logo-text">ANV</div><div class="lname">Anvil</div></div>
+<div class="logo-item"><div class="logo-text">F3</div><div class="lname">Fusion 360</div></div><div class="logo-item"><div class="logo-text">CGD</div><div class="lname">CAD Gripper Design</div></div><div class="logo-item"><div class="logo-text">RMM</div><div class="lname">Robotic Manipulator Modeling</div></div></div>
+</div>
+<div class="skill-section">
+<div class="skill-sec-title"><span>Product, Strategy &amp; Communication</span></div>
+<div class="logos-grid">
+<div class="logo-item"><div class="logo-emoji">🧩</div><div class="lname">Product Thinking</div></div>
+<div class="logo-item"><div class="logo-emoji">👥</div><div class="lname">User Research</div></div>
+<div class="logo-item"><div class="logo-emoji">📊</div><div class="lname">Market Research</div></div>
+<div class="logo-item"><div class="logo-emoji">🔍</div><div class="lname">Competitive Analysis</div></div>
+<div class="logo-item"><div class="logo-emoji">🤖</div><div class="lname">AI Solution Scoping</div></div>
+<div class="logo-item"><div class="logo-emoji">♟️</div><div class="lname">Strategic Analysis</div></div>
+<div class="logo-item"><div class="logo-emoji">📚</div><div class="lname">Research Synthesis</div></div>
+<div class="logo-item"><div class="logo-emoji">📝</div><div class="lname">Technical Documentation</div></div>
+<div class="logo-item"><div class="logo-emoji">🤝</div><div class="lname">Stakeholder Communication</div></div>
+<div class="logo-item"><div class="logo-emoji">🔗</div><div class="lname">Cross-functional Collaboration</div></div>
+</div>
+</div>
+</div>
+</div>
 <div class="page" id="page-contact">
 <div class="page-header"><div class="page-header-grid"></div><div class="eyebrow">Let's talk</div><h1>Get in <em>touch</em></h1><p class="page-header-sub">Open to conversations about robotics, ML, internships, research, product, and strategy.</p></div>
 <div class="content">
-  <div class="contact-grid">
-    <div class="contact-hero">
-      <h2>Let's build<br/><em>something.</em></h2>
-      <p>I'm building toward <strong>robotics, AI/ML, data, software, and product-minded technical roles</strong> and actively looking for internships. If you're working on something interesting in robotics, AI, automation, data systems, or technical product — I'd love to connect.</p>
-      <p>Also happy to chat about projects, Purdue, or anything in between.</p>
-      <a href="Shanvi_Nevatia_Resume_.pdf" target="_blank" class="res-cta">View My Resume ↗</a>
-    </div>
-    <div class="clinks">
-      <a href="mailto:shanvinevatia@gmail.com" class="clink"><div class="clink-icon">✉️</div><div><div class="clink-label">Email</div><div class="clink-val">shanvinevatia@gmail.com</div></div><span class="clink-arrow">→</span></a>
-      <a href="mailto:snevatia@purdue.edu" class="clink"><div class="clink-icon">🎓</div><div><div class="clink-label">Purdue Email</div><div class="clink-val">snevatia@purdue.edu</div></div><span class="clink-arrow">→</span></a>
-      <a href="https://www.linkedin.com/in/shanvi-nevatia/" target="_blank" class="clink"><div class="clink-icon">💼</div><div><div class="clink-label">LinkedIn</div><div class="clink-val">shanvi-nevatia</div></div><span class="clink-arrow">→</span></a>
-      <a href="https://github.com/shanvi-nevatia6" target="_blank" class="clink"><div class="clink-icon">⌨️</div><div><div class="clink-label">GitHub</div><div class="clink-val">shanvi-nevatia6</div></div><span class="clink-arrow">→</span></a>
-    </div>
-  </div>
+<div class="contact-grid">
+<div class="contact-hero">
+<h2>Let's build<br/><em>something.</em></h2>
+<p>I'm building toward <strong>robotics, AI/ML, data, software, and product-minded technical roles</strong> and actively looking for internships. If you're working on something interesting in robotics, AI, automation, data systems, or technical product — I'd love to connect.</p>
+<p>Also happy to chat about projects, Purdue, or anything in between.</p>
+<a class="res-cta" href="Shanvi_Nevatia_Resume_.pdf" target="_blank">View My Resume ↗</a>
+</div>
+<div class="clinks">
+<a class="clink" href="mailto:shanvinevatia@gmail.com"><div class="clink-icon">✉️</div><div><div class="clink-label">Email</div><div class="clink-val">shanvinevatia@gmail.com</div></div><span class="clink-arrow">→</span></a>
+<a class="clink" href="mailto:snevatia@purdue.edu"><div class="clink-icon">🎓</div><div><div class="clink-label">Purdue Email</div><div class="clink-val">snevatia@purdue.edu</div></div><span class="clink-arrow">→</span></a>
+<a class="clink" href="https://www.linkedin.com/in/shanvi-nevatia/" target="_blank"><div class="clink-icon">💼</div><div><div class="clink-label">LinkedIn</div><div class="clink-val">shanvi-nevatia</div></div><span class="clink-arrow">→</span></a>
+<a class="clink" href="https://github.com/shanvi-nevatia6" target="_blank"><div class="clink-icon">⌨️</div><div><div class="clink-label">GitHub</div><div class="clink-val">shanvi-nevatia6</div></div><span class="clink-arrow">→</span></a>
 </div>
 </div>
-
+</div>
+</div>
 <script>
 function toggleMobileMenu(){document.getElementById('mobileMenu').classList.toggle('open')}
 function showPage(name){
@@ -639,6 +607,6 @@ const h=location.hash.replace('#','');
 if(['home','about','experience','projects','skills','contact'].includes(h))showPage(h);
 </script>
 </div>
-<footer><span>© 2026 Shanvi Nevatia</span><span><a href="https://www.linkedin.com/in/shanvi-nevatia/" target="_blank">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/shanvi-nevatia6" target="_blank">GitHub</a> &nbsp;·&nbsp; <a href="Shanvi_Nevatia_Resume_.pdf" target="_blank">Resume</a> &nbsp;·&nbsp; <a href="mailto:shanvinevatia@gmail.com">Email</a></span></footer>
+<footer><span>© 2026 Shanvi Nevatia</span><span><a href="https://www.linkedin.com/in/shanvi-nevatia/" target="_blank">LinkedIn</a>  ·  <a href="https://github.com/shanvi-nevatia6" target="_blank">GitHub</a>  ·  <a href="Shanvi_Nevatia_Resume_.pdf" target="_blank">Resume</a>  ·  <a href="mailto:shanvinevatia@gmail.com">Email</a></span></footer>
 </body>
 </html>
